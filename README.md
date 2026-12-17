@@ -27,7 +27,7 @@ It uses Windows' own media controls, so it changes nothing inside YouTube Music 
 ## Download
 
 1. Install YouTube Music as an app: open [music.youtube.com](https://music.youtube.com) in Chrome or Edge and click **Open in app** (or the install icon in the address bar).
-2. Download **YTMusicMini.exe** from the [latest release](https://github.com/MayankKonduri/Youtube-Music-App/releases/latest).
+2. Download **YTMusicMini.exe** from the [latest release](https://github.com/MayankKonduri/youtube-music-app/releases/latest).
 3. Move it somewhere permanent, such as your Documents folder. It starts with Windows from there.
 4. Double-click it. If Windows says "Windows protected your PC", click **More info**, then **Run anyway**. You see this because the app isn't code-signed.
 5. Minimize YouTube Music, or click another window over it, to see the mini player.
